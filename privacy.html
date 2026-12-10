@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nexora — Privacy Policy</title>
+    <meta
+      name="description"
+      content="How Nexora accesses, uses, stores and deletes your data, including Google user data."
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #ffffff;
+        --fg: #16181d;
+        --muted: #5a6172;
+        --line: #e3e6ee;
+        --card: #f7f8fb;
+        --accent: #4f46e5;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0e1015;
+          --fg: #eef1f7;
+          --muted: #a2a9b8;
+          --line: #262b36;
+          --card: #151923;
+          --accent: #8b8bff;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font: 16px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 56px 20px 72px;
+      }
+      h1 {
+        font-size: 1.9rem;
+        line-height: 1.25;
+        margin: 0 0 8px;
+      }
+      h2 {
+        font-size: 1.12rem;
+        margin: 32px 0 8px;
+      }
+      p {
+        margin: 0 0 12px;
+      }
+      .updated {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin-bottom: 28px;
+      }
+      ul {
+        margin: 0 0 12px;
+        padding-left: 20px;
+      }
+      li {
+        margin: 6px 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 12px 0 16px;
+        font-size: 0.95rem;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 8px 10px;
+        border: 1px solid var(--line);
+        vertical-align: top;
+      }
+      th {
+        background: var(--card);
+        font-weight: 600;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 16px 18px;
+        margin: 20px 0;
+      }
+      a {
+        color: var(--accent);
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        margin-top: 44px;
+        padding-top: 18px;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Nexora · Last updated: 10 December 2026</p>
+
+      <p>
+        This policy explains what data Nexora accesses, why it accesses the data, where the data is stored, and how
+        you can delete it. Nexora is a desktop app that you run yourself. You connect your own accounts with OAuth,
+        and you choose the AI model that the app uses.
+      </p>
+
+      <h2>1. Who controls your data</h2>
+      <p>
+        Nexora runs on your computer. You keep control of your data. The app stores its data in a local database on
+        your computer and in the backend service you run for it. The operator of that backend is the data controller
+        for your installation.
+      </p>
+
+      <h2>2. Data Nexora accesses</h2>
+      <p>
+        Nexora reads a service only after you connect the service and approve the requested permissions. You can
+        refuse any permission, and you can disconnect a service at any time.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Data Nexora reads or changes</th>
+            <th>Why</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Google Account (sign-in)</td>
+            <td>Name, email address, profile picture, account ID</td>
+            <td>To create and open your Nexora account</td>
+          </tr>
+          <tr>
+            <td>Gmail</td>
+            <td>
+              Messages, threads, labels and attachments that you ask about. With write permission: drafts, sent
+              messages and label changes that you ask for.
+            </td>
+            <td>To search, read, summarise, draft, send and label email when you ask</td>
+          </tr>
+          <tr>
+            <td>Google Calendar</td>
+            <td>Calendars and events. With write permission: events that you ask to create or change.</td>
+            <td>To show, plan and change your schedule when you ask</td>
+          </tr>
+          <tr>
+            <td>Google Drive</td>
+            <td>File names, metadata and file content that you ask about. With write permission: files you ask to upload or change.</td>
+            <td>To find, read and save files when you ask</td>
+          </tr>
+          <tr>
+            <td>GitHub, Notion, Linear, Vercel, Figma, Canva, Outlook</td>
+            <td>The data those services return for the permissions you approve</td>
+            <td>To use their tools when you ask</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        Nexora does not read your data in the background. It makes a request only when you give an instruction or
+        when a tool needs the data to answer your instruction.
+      </p>
+
+      <h2>3. How Nexora uses the data</h2>
+      <ul>
+        <li>To answer your request and to run the tool you asked for.</li>
+        <li>To show the result in the app and to keep a short history that you can delete.</li>
+        <li>To keep your connection active, with the access and refresh tokens that the service gives.</li>
+      </ul>
+      <p>Nexora does not use your data for advertising. Nexora does not sell your data.</p>
+
+      <h2>4. AI model providers</h2>
+      <p>
+        Nexora works with an AI model. If you choose a cloud model, the text of your request and the content the
+        tools return go to that model provider, so the model can answer. That provider processes the content under
+        its own terms and privacy policy. If you choose a local model, the content stays on your computer. You choose
+        the model, and you can change it at any time.
+      </p>
+
+      <h2>5. Where the data is stored</h2>
+      <ul>
+        <li>OAuth access and refresh tokens are stored encrypted in the Nexora database on your computer and in your backend.</li>
+        <li>Chat history, tool results and settings are stored in the same local database.</li>
+        <li>Tokens are never sent to the app interface, and they are never written to logs.</li>
+      </ul>
+
+      <h2>6. Sharing</h2>
+      <p>
+        Nexora sends data only to the service that owns it, to the AI model provider you selected, and to no other
+        party. Nexora does not share your data with advertisers, data brokers or analytics companies.
+      </p>
+
+      <h2>7. Google API Services User Data Policy</h2>
+      <div class="card">
+        <p>
+          Nexora's use of information received from Google APIs adheres to the
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer"
+            >Google API Services User Data Policy</a
+          >, including the Limited Use requirements.
+        </p>
+        <p>In particular, Nexora does:</p>
+        <ul>
+          <li>use Google user data only to provide the features that you can see in the app;</li>
+          <li>transfer Google user data only as needed to provide those features, or as the law requires;</li>
+          <li>ask for the smallest set of permissions that a feature needs, and ask for more only when you turn on a write feature.</li>
+        </ul>
+        <p>Nexora does not:</p>
+        <ul>
+          <li>use Google user data for advertising, including personalised and retargeted advertising;</li>
+          <li>sell Google user data;</li>
+          <li>let people read Google user data, except when you ask the app to show it to you, or when the law requires it;</li>
+          <li>use Google user data to train or improve general AI or machine learning models.</li>
+        </ul>
+      </div>
+
+      <h2>8. How long Nexora keeps data</h2>
+      <p>
+        Nexora keeps connected-account tokens until you disconnect the account or delete the app data. Nexora keeps
+        chat history until you delete the chat or the database. Some services give a refresh token that expires on
+        its own; Nexora then asks you to connect again.
+      </p>
+
+      <h2>9. How to delete your data</h2>
+      <ul>
+        <li>In the app, open Connections and select Disconnect for an account. Nexora deletes the saved tokens for that account.</li>
+        <li>You can also revoke access from your Google Account at
+          <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">myaccount.google.com/permissions</a>.
+        </li>
+        <li>To delete everything, delete the Nexora app data folder and the backend database. Local data goes away with them.</li>
+        <li>For a deletion request, write to the contact address below.</li>
+      </ul>
+
+      <h2>10. Security</h2>
+      <p>
+        Tokens are encrypted with a server-side key. The app uses short-lived sessions and a fixed list of allowed
+        redirect addresses for OAuth. No system is fully secure, so keep your computer and your accounts protected.
+      </p>
+
+      <h2>11. Children</h2>
+      <p>Nexora is not made for children under 13, and Nexora does not knowingly collect their data.</p>
+
+      <h2>12. Changes to this policy</h2>
+      <p>
+        If this policy changes, the new version appears on this page with a new date. If a change is important, the
+        app shows a notice.
+      </p>
+
+      <h2>13. Contact</h2>
+      <p>
+        Questions about this policy or about your data: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>
+      </p>
+
+      <footer>
+        <p><a href="./index.html">Nexora home</a> · Privacy Policy · Last updated: 10 December 2026</p>
+      </footer>
+    </main>
+  </body>
+</html>

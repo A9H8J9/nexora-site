@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nexora — AI workspace for your tools</title>
+    <meta
+      name="description"
+      content="Nexora is a desktop AI workspace that connects to your own accounts, such as Gmail, Google Calendar, Google Drive and GitHub, and uses the AI model you choose."
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #ffffff;
+        --fg: #16181d;
+        --muted: #5a6172;
+        --line: #e3e6ee;
+        --card: #f7f8fb;
+        --accent: #4f46e5;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0e1015;
+          --fg: #eef1f7;
+          --muted: #a2a9b8;
+          --line: #262b36;
+          --card: #151923;
+          --accent: #8b8bff;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 56px 20px 72px;
+      }
+      h1 {
+        font-size: 2rem;
+        line-height: 1.25;
+        margin: 0 0 12px;
+      }
+      h2 {
+        font-size: 1.15rem;
+        margin: 36px 0 10px;
+      }
+      p {
+        margin: 0 0 12px;
+      }
+      .lead {
+        color: var(--muted);
+        font-size: 1.05rem;
+      }
+      ul {
+        margin: 0 0 12px;
+        padding-left: 20px;
+      }
+      li {
+        margin: 6px 0;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 16px 18px;
+        margin: 20px 0;
+      }
+      a {
+        color: var(--accent);
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        margin-top: 44px;
+        padding-top: 18px;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Nexora</h1>
+      <p class="lead">
+        Nexora is a desktop app that puts an AI assistant next to your own tools. You sign in to the accounts you
+        trust, choose the AI model you want, and work in one place.
+      </p>
+
+      <h2>What Nexora does</h2>
+      <ul>
+        <li>Chat with an AI model. Use a cloud model with your own API key, or a local model on your computer.</li>
+        <li>Work with files. Nexora reads and writes files in the folders you allow.</li>
+        <li>Connect your accounts with OAuth: Gmail, Google Calendar, Google Drive, GitHub, Notion, Linear and more.</li>
+        <li>Run tools with your permission. Each action shows what it will do before it runs.</li>
+      </ul>
+
+      <h2>Your data stays under your control</h2>
+      <p>
+        Access tokens are stored encrypted on your computer and in your own Nexora backend. Nexora does not sell your
+        data and does not use it for advertising. You can disconnect any account at any time, and the saved tokens
+        are deleted.
+      </p>
+
+      <div class="card">
+        <p>
+          Read the full description in our
+          <a href="./privacy.html">Privacy Policy</a>. It explains which Google user data Nexora asks for, how the
+          data is used, and how you can delete it.
+        </p>
+      </div>
+
+      <h2>Google API Services</h2>
+      <p>
+        Nexora uses Google APIs only to do what you ask. For example, it reads an email when you ask it to summarise
+        that email, and it changes a label when you ask it to change that label. Our use of Google user data follows
+        the Google API Services User Data Policy, including the Limited Use requirements.
+      </p>
+
+      <footer>
+        <p>
+          Nexora is a self-hosted desktop app. This site is the public home page and the privacy policy that Google
+          shows on the sign-in screen.
+        </p>
+        <p>Last updated: 10 December 2026.</p>
+      </footer>
+    </main>
+  </body>
+</html>
